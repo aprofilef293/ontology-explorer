@@ -1,4 +1,4 @@
-# OBO Explorer
+# Ontology Explorer
 
 ### 1.  Abstract
 
